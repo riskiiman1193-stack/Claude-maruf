@@ -1,0 +1,67 @@
+<template>
+  <style>
+/*SHARED*/
+    .strike { position:relative; display:inline-block; color:#13315C; }
+    .strike b { position:absolute; left:-4px; right:-4px; top:50%; height:6px; background:#D7263D; transform-origin:left center; }
+    .row { margin-top:12px; padding:10px 16px; border-radius:12px; background:#fff; border:3px solid #0B2545; font-size:34px; font-weight:900; }
+    .cols { margin-top:12px; display:flex; gap:10px; align-items:center; }
+    .col { flex:1; text-align:center; padding:10px 0; border-radius:10px; background:#fff; border:3px solid #0B2545; font-weight:900; font-size:32px; }
+    .neq { font-size:48px; font-weight:900; color:#D7263D; }
+    .note { position:absolute; left:740px; top:600px; width:290px; padding:22px 22px 26px; background:#FFD23F; border-radius:6px; box-shadow:0 18px 36px rgba(0,0,0,.4); }
+    .note .kick { color:#0B2545; }
+    .note .txt { font-size:38px; font-weight:900; line-height:1.12; margin-top:8px; position:relative; }
+    .ring { position:absolute; left:-12px; top:38px; width:270px; height:70px; overflow:visible; }
+  </style>
+  <div id="root" data-composition-id="s2" data-width="1080" data-height="1920">
+    <div id="s2q" class="q"><span id="s2qi" class="q-in"><span class="rec"></span><span class="tag">TANYA:</span>Emang seberat apa?</span></div>
+
+    <div id="s2lr" class="card L" style="top:330px">
+      <div class="kick">Laporan laba rugi</div>
+      <div class="big"><span class="strike">PSAK 201<b id="s2sk"></b></span></div>
+      <div id="s2new" class="big" style="color:#D7263D">→ PSAK 118</div>
+    </div>
+
+    <div id="s2cat" class="card R" style="top:330px">
+      <div class="kick">Kategori baru</div>
+      <div id="s2c1" class="row">Operasi</div>
+      <div id="s2c2" class="row">Investasi</div>
+      <div id="s2c3" class="row">Pendanaan</div>
+    </div>
+
+    <div id="s2rek" class="card L" style="top:620px">
+      <div class="kick">Rekonsiliasi komparatif</div>
+      <div class="cols"><div class="col">201</div><div class="neq">≠</div><div class="col">118</div></div>
+      <div id="s2man" class="pill r" style="margin-top:14px">MASIH MANUAL</div>
+    </div>
+
+    <div id="s2note" class="note">
+      <div class="kick">Catatan auditor</div>
+      <div class="txt">Angka ini <span>sumbernya</span> dari mana?
+        <svg class="ring" viewBox="0 0 300 70"><ellipse id="s2ring" cx="150" cy="35" rx="138" ry="30" fill="none" stroke="#D7263D" stroke-width="6" stroke-dasharray="900" stroke-dashoffset="900"/></svg>
+      </div>
+    </div>
+  </div>
+  <script>
+  const tl = gsap.timeline({ paused: true });
+  const inn=(s,t,o={})=>tl.fromTo(s,{opacity:0,scale:.82,y:30,rotation:o.r0||0},{opacity:1,scale:1,y:0,rotation:o.r||0,duration:.38,ease:"back.out(1.8)"},t);
+  const out=(s,t)=>tl.to(s,{opacity:0,scale:.9,duration:.25,ease:"power2.in"},t);
+  tl.fromTo("#s2qi",{opacity:0,y:-20},{opacity:1,y:0,duration:.3,ease:"power2.out"},0.02);
+  inn("#s2lr",0.1);
+  tl.fromTo("#s2sk",{scaleX:0},{scaleX:1,duration:.3,ease:"power2.out"},0.8);
+  tl.fromTo("#s2new",{opacity:0,x:-30},{opacity:1,x:0,duration:.3,ease:"power3.out"},1.2);
+  out("#s2lr",4.9);
+  inn("#s2cat",2.0);
+  tl.fromTo("#s2c1",{opacity:.25,backgroundColor:"#ffffff"},{opacity:1,backgroundColor:"#FFD23F",duration:.2},2.9);
+  tl.fromTo("#s2c2",{opacity:.25,backgroundColor:"#ffffff"},{opacity:1,backgroundColor:"#FFD23F",duration:.2},3.49);
+  tl.fromTo("#s2c3",{opacity:.25,backgroundColor:"#ffffff"},{opacity:1,backgroundColor:"#FFD23F",duration:.2},4.08);
+  out("#s2cat",7.4);
+  inn("#s2rek",5.35);
+  tl.fromTo("#s2man",{opacity:0,scale:1.8},{opacity:1,scale:1,duration:.22,ease:"power3.out"},6.72);
+  out("#s2rek",9.75);
+  inn("#s2note",7.62,{r0:12,r:3});
+  tl.to("#s2ring",{strokeDashoffset:0,duration:.5,ease:"power2.out"},9.1);
+  out("#s2note",9.78);
+  tl.to("#s2qi",{opacity:0,y:-20,duration:.2},9.75);
+  window.__timelines["s2"] = tl;
+  </script>
+</template>

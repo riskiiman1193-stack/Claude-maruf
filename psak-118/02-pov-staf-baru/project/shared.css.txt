@@ -1,0 +1,15 @@
+    #root { position:absolute; inset:0; pointer-events:none; font-family:Inter, sans-serif; color:#0B2545; }
+    .q { position:absolute; left:90px; width:900px; top:226px; text-align:center; }
+    .q-in { display:inline-block; padding:16px 30px 18px; border-radius:999px; background:#0B2545; color:#fff; border:4px solid #FFD23F; font-weight:900; font-size:36px; line-height:1.15; box-shadow:0 12px 30px rgba(0,0,0,.35); }
+    .q-in .rec { display:inline-block; width:18px; height:18px; border-radius:50%; background:#D7263D; margin-right:12px; vertical-align:4px; }
+    .q-in .tag { color:#FFD23F; margin-right:10px; }
+    .card { position:absolute; width:268px; padding:22px 24px 24px; border-radius:22px; background:#F4F1EA; border:4px solid #0B2545; box-shadow:0 16px 36px rgba(0,0,0,.38); }
+    .L { left:58px; } .R { left:756px; }
+    .kick { font-size:28px; font-weight:700; letter-spacing:.04em; text-transform:uppercase; color:#13315C; opacity:.85; }
+    .big { font-size:42px; font-weight:900; line-height:1.04; letter-spacing:-.01em; }
+    .mid { font-size:32px; font-weight:700; line-height:1.15; }
+    .red { color:#D7263D; }
+    .navy { background:#0B2545; color:#fff; border-color:#FFD23F; }
+    .navy .kick { color:#FFD23F; }
+    .pill { display:inline-block; padding:6px 16px 8px; border-radius:999px; font-size:30px; font-weight:900; }
+    .pill.r { background:#D7263D; color:#fff; } .pill.y { background:#FFD23F; color:#0B2545; }

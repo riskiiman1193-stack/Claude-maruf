@@ -1,0 +1,80 @@
+<template>
+  <style>
+    #root { position:absolute; inset:0; pointer-events:none; font-family:Inter, sans-serif; color:#0B2545; }
+    .q { position:absolute; left:90px; width:900px; top:226px; text-align:center; }
+    .q-in { display:inline-block; padding:16px 30px 18px; border-radius:999px; background:#0B2545; color:#fff; border:4px solid #FFD23F; font-weight:900; font-size:36px; line-height:1.15; box-shadow:0 12px 30px rgba(0,0,0,.35); }
+    .q-in .rec { display:inline-block; width:18px; height:18px; border-radius:50%; background:#D7263D; margin-right:12px; vertical-align:4px; }
+    .q-in .tag { color:#FFD23F; margin-right:10px; }
+    .card { position:absolute; width:268px; padding:22px 24px 24px; border-radius:22px; background:#F4F1EA; border:4px solid #0B2545; box-shadow:0 16px 36px rgba(0,0,0,.38); }
+    .L { left:58px; } .R { left:756px; }
+    .kick { font-size:28px; font-weight:700; letter-spacing:.04em; text-transform:uppercase; color:#13315C; opacity:.85; }
+    .big { font-size:42px; font-weight:900; line-height:1.04; letter-spacing:-.01em; }
+    .mid { font-size:32px; font-weight:700; line-height:1.15; }
+    .red { color:#D7263D; }
+    .navy { background:#0B2545; color:#fff; border-color:#FFD23F; }
+    .navy .kick { color:#FFD23F; }
+    .pill { display:inline-block; padding:6px 16px 8px; border-radius:999px; font-size:30px; font-weight:900; }
+    .pill.r { background:#D7263D; color:#fff; } .pill.y { background:#FFD23F; color:#0B2545; }
+
+    .sticker { position:absolute; left:58px; top:360px; width:290px; padding:16px 24px 18px; background:#FFD23F; border:4px solid #0B2545; border-radius:16px; font-weight:900; font-size:48px; box-shadow:0 14px 30px rgba(0,0,0,.35); }
+    .sticker small { display:block; font-size:28px; font-weight:700; }
+    .grid { margin-top:14px; display:grid; grid-template-columns:repeat(3,1fr); gap:6px; }
+    .grid i { display:block; height:30px; border-radius:6px; background:rgba(11,37,69,.12); border:2px dashed rgba(11,37,69,.35); }
+    .stamp { position:absolute; left:26px; top:120px; padding:6px 14px; border:5px solid #D7263D; color:#D7263D; font-weight:900; font-size:40px; border-radius:10px; background:rgba(244,241,234,.92); }
+    .file { margin-top:12px; padding:10px 14px; border-radius:12px; background:#fff; border:3px solid #0B2545; font-family:'JetBrains Mono', monospace; font-weight:700; font-size:28px; }
+    .qm { position:absolute; font-weight:900; font-size:150px; color:#FFD23F; -webkit-text-stroke:6px #0B2545; }
+  </style>
+  <div id="root" data-composition-id="s1" data-width="1080" data-height="1920">
+    <div id="s1q" class="q"><span id="s1qi" class="q-in"><span class="rec"></span><span class="tag">TANYA:</span>Susahnya jadi staf akuntansi baru?</span></div>
+
+    <div id="s1st" class="sticker">STAF BARU<small>baru masuk, langsung dikasih tugas</small></div>
+
+    <div id="s1psak" class="card R navy" style="top:330px">
+      <div class="kick">Tugas pertama</div>
+      <div class="big" style="color:#FFD23F">PSAK 118</div>
+      <div class="mid" style="margin-top:8px">Laporan 2027 pakai struktur baru</div>
+    </div>
+
+    <div id="s1map" class="card L" style="top:640px">
+      <div class="kick">Matriks mapping</div>
+      <div class="mid">PSAK 201 → 118</div>
+      <div class="grid"><i></i><i></i><i></i><i></i><i></i><i></i></div>
+      <div id="s1stamp" class="stamp">TIDAK ADA</div>
+    </div>
+
+    <div id="s1tpl" class="card R" style="top:640px">
+      <div class="kick">Folder template</div>
+      <div id="s1f1" class="file">v2.xlsx</div>
+      <div id="s1f2" class="file" style="margin-left:14px">FINAL.xlsx</div>
+      <div id="s1f3" class="file" style="margin-left:-8px">revisi3.xlsx</div>
+      <div id="s1berp" class="pill r" style="margin-top:14px">BERANTAKAN</div>
+    </div>
+
+    <div id="s1q1" class="qm" style="left:170px; top:330px" data-layout-ignore>?</div>
+    <div id="s1q2" class="qm" style="left:800px; top:310px" data-layout-ignore>?</div>
+    <div id="s1q3" class="qm" style="left:860px; top:470px; font-size:110px" data-layout-ignore>?</div>
+  </div>
+  <script>
+  const tl = gsap.timeline({ paused: true });
+  const inn=(s,t,o={})=>tl.fromTo(s,{opacity:0,scale:.82,y:30,rotation:o.r0||0},{opacity:1,scale:1,y:0,rotation:o.r||0,duration:.38,ease:"back.out(1.8)"},t);
+  const out=(s,t)=>tl.to(s,{opacity:0,scale:.9,duration:.25,ease:"power2.in"},t);
+  // question pill visible on frame 0
+  tl.fromTo("#s1qi",{scale:.94},{scale:1,duration:.4,ease:"power2.out"},0);
+  inn("#s1st",2.25,{r0:-12,r:-4}); out("#s1st",5.45);
+  inn("#s1psak",4.1); out("#s1psak",6.95);
+  inn("#s1map",5.65);
+  tl.fromTo("#s1stamp",{opacity:0,scale:2.2,rotation:-18},{opacity:1,scale:1,rotation:-10,duration:.28,ease:"power4.in"},6.45);
+  tl.to("#s1map",{x:-8,duration:.05,yoyo:true,repeat:5,ease:"none"},6.73);
+  out("#s1map",8.55);
+  inn("#s1tpl",7.05);
+  tl.fromTo("#s1f1",{opacity:0,x:60,rotation:0},{opacity:1,x:0,rotation:-3,duration:.25},7.2);
+  tl.fromTo("#s1f2",{opacity:0,x:60,rotation:0},{opacity:1,x:0,rotation:4,duration:.25},7.35);
+  tl.fromTo("#s1f3",{opacity:0,x:60,rotation:0},{opacity:1,x:0,rotation:-5,duration:.25},7.5);
+  tl.fromTo("#s1berp",{opacity:0,scale:1.8},{opacity:1,scale:1,duration:.22,ease:"power3.out"},7.75);
+  out("#s1tpl",9.6);
+  inn("#s1q1",8.6,{r0:-30,r:-12}); inn("#s1q2",8.85,{r0:30,r:14}); inn("#s1q3",9.1,{r0:-20,r:-6});
+  out("#s1q1",9.78); out("#s1q2",9.78); out("#s1q3",9.78);
+  tl.to("#s1qi",{opacity:0,y:-20,duration:.2},9.75);
+  window.__timelines["s1"] = tl;
+  </script>
+</template>
