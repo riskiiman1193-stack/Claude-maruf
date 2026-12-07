@@ -1,0 +1,32 @@
+<template>
+  <style>
+/*SHARED*/
+    .air { position:absolute; left:58px; top:96px; display:flex; align-items:center; gap:16px; padding:12px 22px 13px 18px; border-radius:999px; background:rgba(10,16,32,.82); border:3px solid rgba(255,255,255,.16); color:#fff; font-weight:900; font-size:28px; letter-spacing:.06em; }
+    .air .dot { width:20px; height:20px; border-radius:50%; background:#E5484D; box-shadow:0 0 0 6px rgba(229,72,77,.25); }
+    .air .sub { font-weight:700; color:#FFD23F; letter-spacing:.04em; }
+    .wave { position:absolute; left:792px; top:104px; width:230px; height:52px; display:flex; align-items:center; gap:7px; padding:0 14px; border-radius:999px; background:rgba(10,16,32,.82); border:3px solid rgba(255,255,255,.16); }
+    .wave b { display:block; width:7px; height:34px; border-radius:4px; background:#F97316; transform-origin:50% 50%; }
+  </style>
+  <div id="root" data-composition-id="pod" data-width="1080" data-height="1920">
+    <div id="air" class="air"><span id="dot" class="dot"></span>ON AIR <span class="sub">· PODCAST PENGADAAN</span></div>
+    <div id="wave" class="wave" data-layout-ignore>
+      <b id="w0"></b><b id="w1"></b><b id="w2"></b><b id="w3"></b><b id="w4"></b><b id="w5"></b><b id="w6"></b><b id="w7"></b><b id="w8"></b><b id="w9"></b><b id="w10"></b><b id="w11"></b>
+    </div>
+  </div>
+  <script>
+  const tl = gsap.timeline({ paused: true });
+  tl.fromTo("#air",{opacity:0,x:-40},{opacity:1,x:0,duration:.35,ease:"power3.out"},0.05);
+  tl.fromTo("#wave",{opacity:0,x:40},{opacity:1,x:0,duration:.35,ease:"power3.out"},0.12);
+  // titik merah berkedip (jumlah ulang terbatas)
+  tl.to("#dot",{opacity:.25,duration:.5,ease:"sine.inOut",yoyo:true,repeat:27},0.4);
+  // gelombang suara deterministik: tiap bar berosilasi dengan periode & fase berbeda
+  for (let i=0;i<12;i++){
+    const per = 0.18 + (i*37 % 11)/60;      // 0.18–0.35 dtk
+    const lo = 0.25 + ((i*53) % 7)/20;      // 0.25–0.55
+    const reps = Math.floor(27.6/per);
+    tl.fromTo("#w"+i,{scaleY:lo},{scaleY:1,duration:per,ease:"sine.inOut",yoyo:true,repeat:reps - (reps%2)},0.3 + (i%4)*0.05);
+  }
+  tl.to(["#air","#wave"],{opacity:0,y:-20,duration:.3,ease:"power2.in"},28.0);
+  window.__timelines["pod"] = tl;
+  </script>
+</template>

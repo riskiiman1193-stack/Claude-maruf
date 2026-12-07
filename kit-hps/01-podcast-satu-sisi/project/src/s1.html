@@ -1,0 +1,51 @@
+<template>
+  <style>
+/*SHARED*/
+    .lt { position:absolute; left:58px; top:930px; padding:18px 30px 20px 26px; border-radius:18px; background:rgba(10,16,32,.88); border-left:10px solid #FFD23F; box-shadow:0 14px 30px rgba(0,0,0,.35); color:#fff; }
+    .lt .nm { font-size:46px; font-weight:900; letter-spacing:.02em; }
+    .lt .rl { font-size:28px; font-weight:700; color:#FFD23F; margin-top:2px; }
+    .qm { position:absolute; left:262px; top:300px; font-size:120px; font-weight:900; color:#FFD23F; text-shadow:0 6px 18px rgba(0,0,0,.5); }
+  </style>
+  <div id="root" data-composition-id="s1" data-width="1080" data-height="1920">
+    <div id="s1q" class="q"><span id="s1qi" class="q-in"><span class="tag">HOST</span>Pernah dokumen balik dari UKPBJ?</span></div>
+
+    <div id="s1lt" class="lt"><div class="nm">RINA</div><div class="rl">PPK · Satker Pemda</div></div>
+
+    <div id="s1c1" class="card L" style="top:340px">
+      <div class="kick">Reviu UKPBJ</div>
+      <div class="big" style="font-size:36px">Dokumen dikemba&shy;likan</div>
+      <div id="s1x2" class="stamp" style="left:150px; top:-26px">2×</div>
+    </div>
+
+    <div id="s1c2" class="card R" style="top:360px">
+      <div class="kick">Angka HPS</div>
+      <div class="big">Masuk akal</div>
+      <div id="s1ok" class="pill g" style="margin-top:12px">OK</div>
+    </div>
+
+    <div id="s1c3" class="card L" style="top:360px; border-color:#D7263D">
+      <div class="kick">Sumber harga</div>
+      <div class="big red">Mana buktinya?</div>
+    </div>
+    <div id="s1qm" class="qm" data-layout-ignore>?</div>
+  </div>
+  <script>
+  const tl = gsap.timeline({ paused: true });
+  const inn=(s,t)=>tl.fromTo(s,{opacity:0,scale:.82,y:30},{opacity:1,scale:1,y:0,duration:.38,ease:"back.out(1.8)"},t);
+  const out=(s,t)=>tl.to(s,{opacity:0,scale:.9,duration:.25,ease:"power2.in"},t);
+  tl.fromTo("#s1qi",{opacity:0,y:-20},{opacity:1,y:0,duration:.3,ease:"power2.out"},0.0);
+  tl.fromTo("#s1lt",{opacity:0,x:-60},{opacity:1,x:0,duration:.4,ease:"power3.out"},0.35);
+  tl.to("#s1lt",{opacity:0,x:-60,duration:.3,ease:"power2.in"},2.6);
+  inn("#s1c1",2.86);
+  tl.fromTo("#s1x2",{opacity:0,scale:2.4,rotation:10},{opacity:1,scale:1,rotation:10,duration:.22,ease:"power3.in"},3.62);
+  out("#s1c1",4.6);
+  inn("#s1c2",4.97);
+  tl.fromTo("#s1ok",{opacity:0,scale:1.8},{opacity:1,scale:1,duration:.22,ease:"power3.out"},5.6);
+  out("#s1c2",6.45);
+  inn("#s1c3",7.2);
+  tl.fromTo("#s1qm",{opacity:0,scale:.3,rotation:-25},{opacity:1,scale:1,rotation:8,duration:.4,ease:"back.out(2.5)"},8.0);
+  out("#s1c3",9.6); tl.to("#s1qm",{opacity:0,duration:.2},9.6);
+  tl.to("#s1qi",{opacity:0,y:-20,duration:.2},9.75);
+  window.__timelines["s1"] = tl;
+  </script>
+</template>

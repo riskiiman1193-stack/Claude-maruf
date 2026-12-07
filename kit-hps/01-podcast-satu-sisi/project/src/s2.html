@@ -1,0 +1,59 @@
+<template>
+  <style>
+/*SHARED*/
+    .chat { margin-top:12px; display:flex; flex-direction:column; gap:8px; }
+    .chat i { display:block; height:26px; border-radius:13px 13px 13px 4px; background:#25D366; opacity:.85; }
+    .row { margin-top:10px; padding:8px 12px; border-radius:10px; background:#fff; border:2px solid rgba(11,27,58,.25); font-size:24px; font-weight:800; position:relative; }
+    .row.bad { color:#D7263D; border-color:#D7263D; }
+    .row .strike { position:absolute; left:10px; right:10px; top:50%; height:5px; margin-top:-2px; background:#D7263D; transform-origin:0 50%; }
+  </style>
+  <div id="root" data-composition-id="s2" data-width="1080" data-height="1920">
+    <div id="s2q" class="q"><span id="s2qi" class="q-in"><span class="tag">HOST</span>Kok bisa?</span></div>
+
+    <div id="s2c1" class="card L" style="top:340px">
+      <div class="kick">Nota survei</div>
+      <div class="big">Nyebar di chat</div>
+      <div class="chat"><i id="b1" style="width:80%"></i><i id="b2" style="width:60%"></i><i id="b3" style="width:90%"></i></div>
+    </div>
+
+    <div id="s2c2" class="card R" style="top:350px">
+      <div class="kick">Reviu KAK</div>
+      <div class="big">Tidak dicatat</div>
+      <div id="s2nr" class="pill r" style="margin-top:12px">0 catatan</div>
+    </div>
+
+    <div id="s2c3" class="card L" style="top:340px; width:268px; border-color:#D7263D">
+      <div class="kick">Isi HPS</div>
+      <div class="row">Biaya langsung</div>
+      <div class="row bad">Biaya tak terduga<span id="s2st" class="strike"></span></div>
+      <div id="s2tb" class="pill r" style="margin-top:12px">TIDAK BOLEH</div>
+    </div>
+
+    <div id="s2c4" class="card R navy" style="top:340px">
+      <div class="kick">Akibatnya</div>
+      <div class="big">1 baris keliru</div>
+      <div id="s2stamp" class="stamp" style="left:-30px; top:200px; font-size:36px">PAKET DITAHAN</div>
+    </div>
+  </div>
+  <script>
+  const tl = gsap.timeline({ paused: true });
+  const inn=(s,t)=>tl.fromTo(s,{opacity:0,scale:.82,y:30},{opacity:1,scale:1,y:0,duration:.38,ease:"back.out(1.8)"},t);
+  const out=(s,t)=>tl.to(s,{opacity:0,scale:.9,duration:.25,ease:"power2.in"},t);
+  tl.fromTo("#s2qi",{opacity:0,y:-20},{opacity:1,y:0,duration:.3,ease:"power2.out"},0.02);
+  inn("#s2c1",0.66);
+  ["#b1","#b2","#b3"].forEach((s,i)=>tl.fromTo(s,{opacity:0,x:-30},{opacity:.85,x:0,duration:.2,ease:"power2.out"},1.0+i*0.22));
+  out("#s2c1",2.3);
+  inn("#s2c2",2.48);
+  tl.fromTo("#s2nr",{opacity:0,scale:1.8},{opacity:1,scale:1,duration:.22,ease:"power3.out"},3.4);
+  out("#s2c2",4.05);
+  inn("#s2c3",4.27);
+  tl.fromTo("#s2st",{scaleX:0},{scaleX:1,duration:.3,ease:"power2.out"},4.9);
+  tl.fromTo("#s2tb",{opacity:0,scale:1.8},{opacity:1,scale:1,duration:.22,ease:"power3.out"},5.6);
+  out("#s2c3",6.6);
+  inn("#s2c4",6.75);
+  tl.fromTo("#s2stamp",{opacity:0,scale:2.6,rotation:-8},{opacity:1,scale:1,rotation:-8,duration:.22,ease:"power3.in"},8.4);
+  out("#s2c4",9.65);
+  tl.to("#s2qi",{opacity:0,y:-20,duration:.2},9.75);
+  window.__timelines["s2"] = tl;
+  </script>
+</template>
