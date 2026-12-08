@@ -1,0 +1,587 @@
+[
+ {
+  "word": "Dua",
+  "start": 0.04,
+  "end": 0.287
+ },
+ {
+  "word": "PPK.",
+  "start": 0.287,
+  "end": 1.03
+ },
+ {
+  "word": "Satu",
+  "start": 1.21,
+  "end": 1.73
+ },
+ {
+  "word": "HPS",
+  "start": 1.73,
+  "end": 2.51
+ },
+ {
+  "word": "yang",
+  "start": 2.51,
+  "end": 2.77
+ },
+ {
+  "word": "sama.",
+  "start": 2.77,
+  "end": 3.29
+ },
+ {
+  "word": "Satu",
+  "start": 3.48,
+  "end": 3.883
+ },
+ {
+  "word": "lolos",
+  "start": 3.883,
+  "end": 4.287
+ },
+ {
+  "word": "reviu.",
+  "start": 4.287,
+  "end": 4.69
+ },
+ {
+  "word": "Satu",
+  "start": 4.87,
+  "end": 5.216
+ },
+ {
+  "word": "penuh",
+  "start": 5.216,
+  "end": 5.561
+ },
+ {
+  "word": "catatan.",
+  "start": 5.561,
+  "end": 6.08
+ },
+ {
+  "word": "Bedanya",
+  "start": 6.31,
+  "end": 6.808
+ },
+ {
+  "word": "bukan",
+  "start": 6.808,
+  "end": 7.14
+ },
+ {
+  "word": "di",
+  "start": 7.14,
+  "end": 7.306
+ },
+ {
+  "word": "pengalaman.",
+  "start": 7.306,
+  "end": 7.97
+ },
+ {
+  "word": "Bedanya",
+  "start": 8.18,
+  "end": 8.666
+ },
+ {
+  "word": "di",
+  "start": 8.666,
+  "end": 8.828
+ },
+ {
+  "word": "apa",
+  "start": 8.828,
+  "end": 9.152
+ },
+ {
+  "word": "yang",
+  "start": 9.152,
+  "end": 9.314
+ },
+ {
+  "word": "dicek",
+  "start": 9.314,
+  "end": 9.638
+ },
+ {
+  "word": "sebelum",
+  "start": 9.638,
+  "end": 10.124
+ },
+ {
+  "word": "mengirim.",
+  "start": 10.124,
+  "end": 10.61
+ },
+ {
+  "word": "Reviu",
+  "start": 10.86,
+  "end": 11.161
+ },
+ {
+  "word": "kini",
+  "start": 11.161,
+  "end": 11.463
+ },
+ {
+  "word": "mengikuti",
+  "start": 11.463,
+  "end": 12.066
+ },
+ {
+  "word": "Peraturan",
+  "start": 12.066,
+  "end": 12.669
+ },
+ {
+  "word": "LKPP",
+  "start": 12.669,
+  "end": 13.271
+ },
+ {
+  "word": "tiga",
+  "start": 13.271,
+  "end": 13.573
+ },
+ {
+  "word": "tahun",
+  "start": 13.573,
+  "end": 13.874
+ },
+ {
+  "word": "dua",
+  "start": 13.874,
+  "end": 14.025
+ },
+ {
+  "word": "ribu",
+  "start": 14.025,
+  "end": 14.326
+ },
+ {
+  "word": "dua",
+  "start": 14.326,
+  "end": 14.477
+ },
+ {
+  "word": "puluh",
+  "start": 14.477,
+  "end": 14.779
+ },
+ {
+  "word": "enam.",
+  "start": 14.779,
+  "end": 15.08
+ },
+ {
+  "word": "PPK",
+  "start": 15.36,
+  "end": 15.829
+ },
+ {
+  "word": "pertama",
+  "start": 15.829,
+  "end": 16.298
+ },
+ {
+  "word": "mengecek",
+  "start": 16.298,
+  "end": 16.767
+ },
+ {
+  "word": "dulu.",
+  "start": 16.767,
+  "end": 17.08
+ },
+ {
+  "word": "Spesifikasi",
+  "start": 17.31,
+  "end": 18.499
+ },
+ {
+  "word": "dan",
+  "start": 18.499,
+  "end": 18.737
+ },
+ {
+  "word": "KAK,",
+  "start": 18.737,
+  "end": 19.45
+ },
+ {
+  "word": "siap.",
+  "start": 19.72,
+  "end": 19.937
+ },
+ {
+  "word": "Biaya",
+  "start": 19.937,
+  "end": 20.37
+ },
+ {
+  "word": "tak",
+  "start": 20.37,
+  "end": 20.587
+ },
+ {
+  "word": "terduga,",
+  "start": 20.587,
+  "end": 21.237
+ },
+ {
+  "word": "lain-lain,",
+  "start": 21.237,
+  "end": 21.67
+ },
+ {
+  "word": "dan",
+  "start": 21.8,
+  "end": 22.025
+ },
+ {
+  "word": "PPh,",
+  "start": 22.025,
+  "end": 22.7
+ },
+ {
+  "word": "dikeluarkan.",
+  "start": 22.7,
+  "end": 23.6
+ },
+ {
+  "word": "Tiap",
+  "start": 23.78,
+  "end": 23.962
+ },
+ {
+  "word": "harga",
+  "start": 23.962,
+  "end": 24.327
+ },
+ {
+  "word": "ditempeli",
+  "start": 24.327,
+  "end": 25.056
+ },
+ {
+  "word": "bukti.",
+  "start": 25.056,
+  "end": 25.42
+ },
+ {
+  "word": "Rancangan",
+  "start": 25.61,
+  "end": 26.188
+ },
+ {
+  "word": "kontrak,",
+  "start": 26.188,
+  "end": 26.573
+ },
+ {
+  "word": "uang",
+  "start": 26.573,
+  "end": 26.765
+ },
+ {
+  "word": "muka",
+  "start": 26.765,
+  "end": 27.15
+ },
+ {
+  "word": "dan",
+  "start": 27.15,
+  "end": 27.343
+ },
+ {
+  "word": "jaminan,",
+  "start": 27.343,
+  "end": 27.92
+ },
+ {
+  "word": "sudah",
+  "start": 28.06,
+  "end": 28.405
+ },
+ {
+  "word": "ada.",
+  "start": 28.405,
+  "end": 28.75
+ },
+ {
+  "word": "PPK",
+  "start": 29.02,
+  "end": 29.57
+ },
+ {
+  "word": "kedua",
+  "start": 29.57,
+  "end": 29.937
+ },
+ {
+  "word": "langsung",
+  "start": 29.937,
+  "end": 30.303
+ },
+ {
+  "word": "kirim",
+  "start": 30.303,
+  "end": 30.67
+ },
+ {
+  "word": "ke",
+  "start": 30.67,
+  "end": 30.853
+ },
+ {
+  "word": "UKPBJ.",
+  "start": 30.853,
+  "end": 31.77
+ },
+ {
+  "word": "HPS",
+  "start": 31.96,
+  "end": 32.484
+ },
+ {
+  "word": "itu",
+  "start": 32.484,
+  "end": 32.833
+ },
+ {
+  "word": "masih",
+  "start": 32.833,
+  "end": 33.183
+ },
+ {
+  "word": "memuat",
+  "start": 33.183,
+  "end": 33.532
+ },
+ {
+  "word": "biaya",
+  "start": 33.532,
+  "end": 33.881
+ },
+ {
+  "word": "tak",
+  "start": 33.881,
+  "end": 34.056
+ },
+ {
+  "word": "terduga.",
+  "start": 34.056,
+  "end": 34.58
+ },
+ {
+  "word": "Lalu",
+  "start": 34.81,
+  "end": 35.13
+ },
+ {
+  "word": "APIP",
+  "start": 35.13,
+  "end": 35.77
+ },
+ {
+  "word": "datang",
+  "start": 35.77,
+  "end": 36.09
+ },
+ {
+  "word": "meminta",
+  "start": 36.09,
+  "end": 36.57
+ },
+ {
+  "word": "bukti.",
+  "start": 36.57,
+  "end": 36.89
+ },
+ {
+  "word": "PPK",
+  "start": 37.01,
+  "end": 37.587
+ },
+ {
+  "word": "pertama",
+  "start": 37.587,
+  "end": 38.164
+ },
+ {
+  "word": "membuka",
+  "start": 38.164,
+  "end": 38.741
+ },
+ {
+  "word": "satu",
+  "start": 38.741,
+  "end": 39.125
+ },
+ {
+  "word": "folder.",
+  "start": 39.125,
+  "end": 39.51
+ },
+ {
+  "word": "PPK",
+  "start": 39.69,
+  "end": 40.195
+ },
+ {
+  "word": "kedua",
+  "start": 40.195,
+  "end": 40.532
+ },
+ {
+  "word": "mencari",
+  "start": 40.532,
+  "end": 41.038
+ },
+ {
+  "word": "satu",
+  "start": 41.038,
+  "end": 41.375
+ },
+ {
+  "word": "per",
+  "start": 41.375,
+  "end": 41.543
+ },
+ {
+  "word": "satu.",
+  "start": 41.543,
+  "end": 41.88
+ },
+ {
+  "word": "Folder",
+  "start": 42.07,
+  "end": 42.438
+ },
+ {
+  "word": "itu",
+  "start": 42.438,
+  "end": 42.805
+ },
+ {
+  "word": "sudah",
+  "start": 42.805,
+  "end": 43.173
+ },
+ {
+  "word": "disiapkan",
+  "start": 43.173,
+  "end": 43.724
+ },
+ {
+  "word": "di",
+  "start": 43.724,
+  "end": 43.908
+ },
+ {
+  "word": "Kit",
+  "start": 43.908,
+  "end": 44.092
+ },
+ {
+  "word": "HPS",
+  "start": 44.092,
+  "end": 44.643
+ },
+ {
+  "word": "dan",
+  "start": 44.643,
+  "end": 44.827
+ },
+ {
+  "word": "Persiapan",
+  "start": 44.827,
+  "end": 45.379
+ },
+ {
+  "word": "Pengadaan.",
+  "start": 45.379,
+  "end": 45.93
+ },
+ {
+  "word": "Dua",
+  "start": 46.08,
+  "end": 46.257
+ },
+ {
+  "word": "puluh",
+  "start": 46.257,
+  "end": 46.611
+ },
+ {
+  "word": "dokumen",
+  "start": 46.611,
+  "end": 47.143
+ },
+ {
+  "word": "Word,",
+  "start": 47.143,
+  "end": 47.32
+ },
+ {
+  "word": "tiga",
+  "start": 47.5,
+  "end": 47.82
+ },
+ {
+  "word": "alat",
+  "start": 47.82,
+  "end": 48.14
+ },
+ {
+  "word": "Excel,",
+  "start": 48.14,
+  "end": 48.46
+ },
+ {
+  "word": "siap",
+  "start": 48.6,
+  "end": 48.793
+ },
+ {
+  "word": "edit.",
+  "start": 48.793,
+  "end": 49.18
+ },
+ {
+  "word": "Klik",
+  "start": 49.42,
+  "end": 49.585
+ },
+ {
+  "word": "tombol",
+  "start": 49.585,
+  "end": 49.915
+ },
+ {
+  "word": "di",
+  "start": 49.915,
+  "end": 50.08
+ },
+ {
+  "word": "bawah,",
+  "start": 50.08,
+  "end": 50.41
+ },
+ {
+  "word": "cek",
+  "start": 50.53,
+  "end": 50.684
+ },
+ {
+  "word": "isinya",
+  "start": 50.684,
+  "end": 51.147
+ },
+ {
+  "word": "sekarang.",
+  "start": 51.147,
+  "end": 51.61
+ }
+]
