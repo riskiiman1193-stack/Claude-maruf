@@ -1,0 +1,30 @@
+Buatkan video animasi vertikal rasio 9:16 (1080x1920 piksel) berdurasi 34-38 detik. Ini video iklan untuk pemilik, tenaga ahli, dan admin perusahaan konsultan perencana atau pengawas, serta konsultan perorangan: seorang pendaki membawa map berkas penawaran mendaki gunung berkabut melewati 5 pos peristirahatan sampai bendera di puncak.
+
+ATURAN TEKNIS WAJIB (DILARANG MELANGGAR):
+1. JANGAN gunakan model AI pembuat video (Veo atau generator video AI lain).
+2. Buat semua aset visual sebagai gambar diam memakai Nano Banana dengan gaya ilustrasi isometrik bersih seperti diorama mini, sudut 30 derajat, warna pastel cerah, bayangan lembut. Lapisan terpisah: latar langit cerah dan lereng gunung isometrik berundak, karakter utama pendaki laki-laki muda berkacamata dengan helm kuning, jaket biru, dan ransel yang membawa map berkas biru, antagonis berupa 3 gumpalan kabut abu-ungu yang punya mata sipit dan menghalangi jalur, dan 7 benda: 5 pos peristirahatan berupa gubuk atau tenda mungil dengan tiang bendera kecil, bendera besar di puncak, dan map berkas biru.
+3. JANGAN menaruh tulisan apa pun di dalam gambar Nano Banana. Semua teks di layar (badge, label kabut, nomor dan label pos, subtitle, kartu produk) dirender lewat kode dengan font sans-serif tebal supaya ejaannya pasti benar.
+4. Animasikan semua gerakan karakter, kamera (pan, zoom, shake), dan motion graphic sepenuhnya dengan kode (Python + MoviePy/PIL/OpenCV, atau HTML5 Canvas headless). Pakai easing ease-in-out. Setiap 2-3 detik harus ada perubahan visual; tidak boleh ada frame diam lebih dari 1 detik.
+5. Komposisi: kaki pendaki selalu berpijak di jalur gunung (tidak melayang). Kartu, badge, dan label TIDAK BOLEH menutupi wajah pendaki; letakkan di samping atau di atas kepala. Teks penting berada di area aman: 120-960 px horizontal, 220-1500 px vertikal.
+6. Frame pertama (detik 0) sudah menampilkan pendaki DAN badge hook "5 POS, 1 BERKAS SIAP KIRIM" secara penuh.
+7. Gabungkan visual, motion graphic, narasi, dan SFX, lalu render sendiri menjadi satu file MP4 (H.264 + AAC) yang siap diunduh.
+
+PALET WARNA: langit dan lereng pastel biru muda #EFF6FF dan biru #BFDBFE, aksen tombol oranye #F97316, highlight subtitle kuning #FCD34D, merah #DC2626 untuk label kabut masalah, hijau #16A34A untuk centang dan penanda pos yang berhasil dilewati.
+
+AUDIO:
+- Narasi Bahasa Indonesia dengan TTS berkualitas tinggi, suara LAKI-LAKI dewasa sekitar 35 tahun, nada tegas dan bersemangat seperti pemandu ekspedisi, cepat (sekitar 1,15x). Jeda antarkalimat maksimal 0,3 detik.
+- Bacakan naskah di bawah PERSIS, tanpa menambah, mengurangi, atau mengganti kata.
+- SFX sintetis/prosedural sinkron dengan aksi: angin berdesir saat kabut tebal, langkah kaki di kerikil, "ting" cerah tiap pos berhasil dicapai, "whoosh" saat kabut tersibak, kibaran bendera di puncak, dan bunyi "klik" lembut di CTA. Musik latar tipis bertempo cepat dan optimis, volume rendah di bawah narasi. Loudness akhir sekitar -14 LUFS, true peak maksimal -1,5 dBTP.
+- Subtitle burn-in per 2-4 kata, sinkron dengan narasi, di sepertiga bawah layar (tidak menutupi wajah). Kata kunci "Lima", "kabut", "bentrok", "tidak cocok", "kurang", "KAK", "Kit", "Word", "Excel" berwarna kuning #FCD34D. Angka tampil sebagai digit.
+
+NASKAH NARASI (90 kata):
+"Lima pos menuju berkas penawaran yang siap dikirim. Pendaki konsultan menembus kabut: jadwal bentrok, rekap tidak cocok, lampiran kurang. Pos pertama: panduan dan daftar periksa kesiapan. Pos kedua: kualifikasi dan lembar kendali masa berlaku. Pos ketiga: usulan teknis yang nyambung ke KAK. Pos keempat: biaya dan jadwal tenaga ahli. Pos kelima: laporan dan tagihan. Kabut hilang, bendera berkibar di puncak. Semuanya ada di Kit Penyedia Jasa Konsultansi Pemerintah, Peraturan LKPP tiga tahun dua ribu dua puluh enam: dua puluh dokumen Word, tiga alat Excel, siap edit. Klik tombol di bawah."
+
+STRUKTUR ADEGAN (total sekitar 36 detik, sinkronkan dengan narasi):
+1. 00:00-00:05 HOOK: Pendaki berdiri di kaki gunung isometrik, memandang lereng yang ditandai 5 bendera kecil dari bawah ke puncak. Badge "5 POS, 1 BERKAS SIAP KIRIM" sudah tampil penuh sejak frame pertama, di atas kepala pendaki. Kamera zoom out pelan menampilkan seluruh jalur.
+2. 00:05-00:09 KONFLIK: Tiga gumpalan kabut menutup jalur satu per satu dengan angin berdesir. Label merah di atas tiap kabut: "JADWAL BENTROK", "REKAP TIDAK COCOK", "LAMPIRAN KURANG". Pendaki mengangkat tangan melindungi map berkas. Kamera sedikit bergetar.
+3. 00:09-00:24 KLIMAKS: Pendaki naik pos demi pos, masing-masing sekitar 3 detik. Pos 1 tampil dengan label "PANDUAN DAN DAFTAR PERIKSA", kabut pertama tersibak. Pos 2 dengan label "KUALIFIKASI DAN KENDALI MASA BERLAKU", kabut kedua tersibak. Pos 3 dengan label "USULAN TEKNIS NYAMBUNG KE KAK". Pos 4 dengan label "BIAYA DAN JADWAL AHLI", kabut ketiga tersibak. Pos 5 dengan label "LAPORAN DAN TAGIHAN". Tiap pos yang dicapai berpendar kuning, diberi centang hijau, dan satu bendera kecil di tiang pos menyala.
+4. 00:24-00:28 RESOLUSI: Kabut hilang sepenuhnya, pendaki sampai di puncak dan menancapkan bendera besar bersama map berkas, langit cerah. Teks positif singkat di atas kepala: "SIAP DIKIRIM".
+5. 00:28-00:36 CTA: Latar berubah biru #1E3A8A polos. Kartu produk "Kit Penyedia Jasa Konsultansi Pemerintah LKPP 3/2026" dengan chip "20 Word", "3 Excel", "Siap edit". Tombol oranye #F97316 besar "KLIK TOMBOL DI BAWAH" dengan panah ke bawah yang berdenyut sampai akhir. Teks kecil di bawah kartu: "Template dan kalkulator isian siap edit, bukan jaminan menang seleksi, bukan opini hukum atau pajak."
+
+LARANGAN ISI: tanpa harga, angka rupiah, diskon, atau harga coret. Tanpa logo atau nama brand. Tanpa testimoni, rating, atau klaim di luar naskah. Tanpa karakter atau gaya milik pihak lain.
