@@ -1,0 +1,622 @@
+[
+ {
+  "word": "Dua",
+  "start": 0.0,
+  "end": 0.242
+ },
+ {
+  "word": "akuntan.",
+  "start": 0.242,
+  "end": 0.97
+ },
+ {
+  "word": "Satu",
+  "start": 1.21,
+  "end": 1.51
+ },
+ {
+  "word": "laporan",
+  "start": 1.51,
+  "end": 1.96
+ },
+ {
+  "word": "laba",
+  "start": 1.96,
+  "end": 2.26
+ },
+ {
+  "word": "rugi",
+  "start": 2.26,
+  "end": 2.56
+ },
+ {
+  "word": "yang",
+  "start": 2.56,
+  "end": 2.71
+ },
+ {
+  "word": "sama.",
+  "start": 2.71,
+  "end": 3.01
+ },
+ {
+  "word": "Satu",
+  "start": 3.22,
+  "end": 3.597
+ },
+ {
+  "word": "lolos",
+  "start": 3.597,
+  "end": 3.973
+ },
+ {
+  "word": "reviu.",
+  "start": 3.973,
+  "end": 4.35
+ },
+ {
+  "word": "Satu",
+  "start": 4.58,
+  "end": 4.983
+ },
+ {
+  "word": "penuh",
+  "start": 4.983,
+  "end": 5.386
+ },
+ {
+  "word": "catatan.",
+  "start": 5.386,
+  "end": 5.99
+ },
+ {
+  "word": "Bedanya",
+  "start": 6.29,
+  "end": 6.779
+ },
+ {
+  "word": "bukan",
+  "start": 6.779,
+  "end": 7.105
+ },
+ {
+  "word": "di",
+  "start": 7.105,
+  "end": 7.268
+ },
+ {
+  "word": "pengalaman.",
+  "start": 7.268,
+  "end": 7.92
+ },
+ {
+  "word": "Bedanya",
+  "start": 8.21,
+  "end": 8.718
+ },
+ {
+  "word": "di",
+  "start": 8.718,
+  "end": 8.887
+ },
+ {
+  "word": "apa",
+  "start": 8.887,
+  "end": 9.226
+ },
+ {
+  "word": "yang",
+  "start": 9.226,
+  "end": 9.395
+ },
+ {
+  "word": "dicek",
+  "start": 9.395,
+  "end": 9.734
+ },
+ {
+  "word": "sebelum",
+  "start": 9.734,
+  "end": 10.242
+ },
+ {
+  "word": "dikirim.",
+  "start": 10.242,
+  "end": 10.75
+ },
+ {
+  "word": "Mulai",
+  "start": 11.02,
+  "end": 11.3
+ },
+ {
+  "word": "satu",
+  "start": 11.3,
+  "end": 11.58
+ },
+ {
+  "word": "Januari",
+  "start": 11.58,
+  "end": 12.0
+ },
+ {
+  "word": "dua",
+  "start": 12.0,
+  "end": 12.14
+ },
+ {
+  "word": "ribu",
+  "start": 12.14,
+  "end": 12.42
+ },
+ {
+  "word": "dua",
+  "start": 12.42,
+  "end": 12.56
+ },
+ {
+  "word": "puluh",
+  "start": 12.56,
+  "end": 12.84
+ },
+ {
+  "word": "tujuh,",
+  "start": 12.84,
+  "end": 13.12
+ },
+ {
+  "word": "laporan",
+  "start": 13.26,
+  "end": 13.743
+ },
+ {
+  "word": "keuangan",
+  "start": 13.743,
+  "end": 14.064
+ },
+ {
+  "word": "wajib",
+  "start": 14.064,
+  "end": 14.386
+ },
+ {
+  "word": "mengikuti",
+  "start": 14.386,
+  "end": 15.03
+ },
+ {
+  "word": "PSAK",
+  "start": 15.03,
+  "end": 15.673
+ },
+ {
+  "word": "seratus",
+  "start": 15.673,
+  "end": 16.156
+ },
+ {
+  "word": "delapan",
+  "start": 16.156,
+  "end": 16.638
+ },
+ {
+  "word": "belas.",
+  "start": 16.638,
+  "end": 16.96
+ },
+ {
+  "word": "Akuntan",
+  "start": 17.25,
+  "end": 17.7
+ },
+ {
+  "word": "pertama",
+  "start": 17.7,
+  "end": 18.15
+ },
+ {
+  "word": "mengecek",
+  "start": 18.15,
+  "end": 18.6
+ },
+ {
+  "word": "dulu.",
+  "start": 18.6,
+  "end": 18.9
+ },
+ {
+  "word": "Laba",
+  "start": 19.13,
+  "end": 19.387
+ },
+ {
+  "word": "operasi,",
+  "start": 19.387,
+  "end": 19.9
+ },
+ {
+  "word": "ada.",
+  "start": 20.09,
+  "end": 20.5
+ },
+ {
+  "word": "Laba",
+  "start": 20.73,
+  "end": 21.01
+ },
+ {
+  "word": "sebelum",
+  "start": 21.01,
+  "end": 21.43
+ },
+ {
+  "word": "pendanaan",
+  "start": 21.43,
+  "end": 21.85
+ },
+ {
+  "word": "dan",
+  "start": 21.85,
+  "end": 21.99
+ },
+ {
+  "word": "pajak,",
+  "start": 21.99,
+  "end": 22.27
+ },
+ {
+  "word": "ada.",
+  "start": 22.5,
+  "end": 22.94
+ },
+ {
+  "word": "Angka",
+  "start": 23.15,
+  "end": 23.44
+ },
+ {
+  "word": "komparatif",
+  "start": 23.44,
+  "end": 24.02
+ },
+ {
+  "word": "dua",
+  "start": 24.02,
+  "end": 24.165
+ },
+ {
+  "word": "ribu",
+  "start": 24.165,
+  "end": 24.455
+ },
+ {
+  "word": "dua",
+  "start": 24.455,
+  "end": 24.6
+ },
+ {
+  "word": "puluh",
+  "start": 24.6,
+  "end": 24.89
+ },
+ {
+  "word": "enam,",
+  "start": 24.89,
+  "end": 25.18
+ },
+ {
+  "word": "disajikan",
+  "start": 25.18,
+  "end": 25.76
+ },
+ {
+  "word": "ulang.",
+  "start": 25.76,
+  "end": 26.05
+ },
+ {
+  "word": "UKTM,",
+  "start": 26.29,
+  "end": 26.95
+ },
+ {
+  "word": "diungkapkan",
+  "start": 27.08,
+  "end": 27.637
+ },
+ {
+  "word": "di",
+  "start": 27.637,
+  "end": 27.823
+ },
+ {
+  "word": "catatan.",
+  "start": 27.823,
+  "end": 28.38
+ },
+ {
+  "word": "Akuntan",
+  "start": 28.68,
+  "end": 29.176
+ },
+ {
+  "word": "kedua",
+  "start": 29.176,
+  "end": 29.507
+ },
+ {
+  "word": "langsung",
+  "start": 29.507,
+  "end": 29.838
+ },
+ {
+  "word": "kirim",
+  "start": 29.838,
+  "end": 30.168
+ },
+ {
+  "word": "ke",
+  "start": 30.168,
+  "end": 30.334
+ },
+ {
+  "word": "auditor.",
+  "start": 30.334,
+  "end": 30.83
+ },
+ {
+  "word": "Laporannya",
+  "start": 31.03,
+  "end": 31.674
+ },
+ {
+  "word": "masih",
+  "start": 31.674,
+  "end": 31.996
+ },
+ {
+  "word": "berkerangka",
+  "start": 31.996,
+  "end": 32.641
+ },
+ {
+  "word": "PSAK",
+  "start": 32.641,
+  "end": 33.285
+ },
+ {
+  "word": "dua",
+  "start": 33.285,
+  "end": 33.446
+ },
+ {
+  "word": "ratus",
+  "start": 33.446,
+  "end": 33.768
+ },
+ {
+  "word": "satu.",
+  "start": 33.768,
+  "end": 34.09
+ },
+ {
+  "word": "Lalu",
+  "start": 34.31,
+  "end": 34.633
+ },
+ {
+  "word": "auditor",
+  "start": 34.633,
+  "end": 35.117
+ },
+ {
+  "word": "datang",
+  "start": 35.117,
+  "end": 35.44
+ },
+ {
+  "word": "meminta",
+  "start": 35.44,
+  "end": 35.924
+ },
+ {
+  "word": "daftar",
+  "start": 35.924,
+  "end": 36.247
+ },
+ {
+  "word": "bukti.",
+  "start": 36.247,
+  "end": 36.57
+ },
+ {
+  "word": "Akuntan",
+  "start": 36.83,
+  "end": 37.268
+ },
+ {
+  "word": "pertama",
+  "start": 37.268,
+  "end": 37.707
+ },
+ {
+  "word": "membuka",
+  "start": 37.707,
+  "end": 38.145
+ },
+ {
+  "word": "satu",
+  "start": 38.145,
+  "end": 38.438
+ },
+ {
+  "word": "folder.",
+  "start": 38.438,
+  "end": 38.73
+ },
+ {
+  "word": "Akuntan",
+  "start": 38.91,
+  "end": 39.395
+ },
+ {
+  "word": "kedua",
+  "start": 39.395,
+  "end": 39.718
+ },
+ {
+  "word": "mencari",
+  "start": 39.718,
+  "end": 40.202
+ },
+ {
+  "word": "satu",
+  "start": 40.202,
+  "end": 40.525
+ },
+ {
+  "word": "per",
+  "start": 40.525,
+  "end": 40.687
+ },
+ {
+  "word": "satu.",
+  "start": 40.687,
+  "end": 41.01
+ },
+ {
+  "word": "Folder",
+  "start": 41.26,
+  "end": 41.588
+ },
+ {
+  "word": "itu",
+  "start": 41.588,
+  "end": 41.915
+ },
+ {
+  "word": "sudah",
+  "start": 41.915,
+  "end": 42.243
+ },
+ {
+  "word": "disiapkan",
+  "start": 42.243,
+  "end": 42.735
+ },
+ {
+  "word": "di",
+  "start": 42.735,
+  "end": 42.898
+ },
+ {
+  "word": "Kit",
+  "start": 42.898,
+  "end": 43.062
+ },
+ {
+  "word": "Transisi",
+  "start": 43.062,
+  "end": 43.554
+ },
+ {
+  "word": "PSAK",
+  "start": 43.554,
+  "end": 44.209
+ },
+ {
+  "word": "seratus",
+  "start": 44.209,
+  "end": 44.701
+ },
+ {
+  "word": "delapan",
+  "start": 44.701,
+  "end": 45.192
+ },
+ {
+  "word": "belas.",
+  "start": 45.192,
+  "end": 45.52
+ },
+ {
+  "word": "Dua",
+  "start": 45.66,
+  "end": 45.824
+ },
+ {
+  "word": "puluh",
+  "start": 45.824,
+  "end": 46.153
+ },
+ {
+  "word": "dokumen",
+  "start": 46.153,
+  "end": 46.646
+ },
+ {
+  "word": "Word,",
+  "start": 46.646,
+  "end": 46.81
+ },
+ {
+  "word": "tiga",
+  "start": 46.97,
+  "end": 47.332
+ },
+ {
+  "word": "alat",
+  "start": 47.332,
+  "end": 47.694
+ },
+ {
+  "word": "Excel,",
+  "start": 47.694,
+  "end": 48.057
+ },
+ {
+  "word": "siap",
+  "start": 48.057,
+  "end": 48.238
+ },
+ {
+  "word": "edit.",
+  "start": 48.238,
+  "end": 48.6
+ },
+ {
+  "word": "Klik",
+  "start": 48.84,
+  "end": 48.997
+ },
+ {
+  "word": "tombol",
+  "start": 48.997,
+  "end": 49.31
+ },
+ {
+  "word": "di",
+  "start": 49.31,
+  "end": 49.467
+ },
+ {
+  "word": "bawah,",
+  "start": 49.467,
+  "end": 49.78
+ },
+ {
+  "word": "cek",
+  "start": 49.91,
+  "end": 50.071
+ },
+ {
+  "word": "isinya",
+  "start": 50.071,
+  "end": 50.556
+ },
+ {
+  "word": "sekarang.",
+  "start": 50.556,
+  "end": 51.04
+ }
+]
