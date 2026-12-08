@@ -1,0 +1,30 @@
+Buatkan video animasi vertikal rasio 9:16 (1080x1920 piksel) berdurasi 34-38 detik. Ini video iklan untuk pemilik, tenaga ahli, dan admin perusahaan konsultan perencana atau pengawas, serta konsultan perorangan: seekor Kancil membawa map berkas penawaran menyeberangi sungai penuh buaya dengan melompati 4 batu, dan tiap batu mengalahkan satu buaya.
+
+ATURAN TEKNIS WAJIB (DILARANG MELANGGAR):
+1. JANGAN gunakan model AI pembuat video (Veo atau generator video AI lain).
+2. Buat semua aset visual sebagai gambar diam memakai Nano Banana dengan gaya ilustrasi potongan kertas berlapis (paper cut-out), tekstur kertas halus, bayangan jatuh tipis antarlapis, tepi sedikit tidak rata. Lapisan terpisah: latar sungai dan hutan tropis saat senja (langit biru navy ke ungu, sungai biru tua, pepohonan berlapis), karakter utama Kancil kecil berkacamata dengan rompi proyek oranye dan helm putih yang memeluk map berkas biru, antagonis berupa seekor buaya hijau yang dibuat dalam 4 posisi (mengintip, membuka mulut, mengibas ekor, tenggelam), dan 6 benda: 4 batu loncatan berwarna abu-biru yang masing-masing punya efek cahaya kuning, map berkas biru, dan gedung kantor kecil bercahaya di tepi seberang.
+3. JANGAN menaruh tulisan apa pun di dalam gambar Nano Banana. Semua teks di layar (badge, label di atas buaya, label batu, subtitle, kartu produk) dirender lewat kode dengan font sans-serif tebal supaya ejaannya pasti benar.
+4. Animasikan semua gerakan karakter, kamera (pan, zoom, shake), dan motion graphic sepenuhnya dengan kode (Python + MoviePy/PIL/OpenCV, atau HTML5 Canvas headless). Pakai easing ease-in-out. Setiap 2-3 detik harus ada perubahan visual; tidak boleh ada frame diam lebih dari 1 detik.
+5. Komposisi: kaki Kancil selalu berpijak di tepi sungai atau di atas batu (tidak melayang). Kartu, badge, dan label TIDAK BOLEH menutupi wajah Kancil; letakkan di samping atau di atas kepala. Teks penting berada di area aman: 120-960 px horizontal, 220-1500 px vertikal.
+6. Frame pertama (detik 0) sudah menampilkan Kancil DAN badge hook "4 JEBAKAN BERKAS PENAWARAN" secara penuh.
+7. Gabungkan visual, motion graphic, narasi, dan SFX, lalu render sendiri menjadi satu file MP4 (H.264 + AAC) yang siap diunduh.
+
+PALET WARNA: latar senja biru navy #1E3A8A ke ungu gelap, aksen tombol oranye #F97316, highlight subtitle kuning #FCD34D, merah #DC2626 untuk label masalah di atas buaya, hijau #16A34A untuk centang dan penanda solusi.
+
+AUDIO:
+- Narasi Bahasa Indonesia dengan TTS berkualitas tinggi, suara PEREMPUAN dewasa sekitar 30 tahun, nada hangat tapi tegas seperti pendongeng, cepat (sekitar 1,15x). Jeda antarkalimat maksimal 0,3 detik.
+- Bacakan naskah di bawah PERSIS, tanpa menambah, mengurangi, atau mengganti kata.
+- SFX sintetis/prosedural sinkron dengan aksi: percikan air, geraman kartun buaya saat muncul, "boing" lembut saat Kancil melompat, "ting" cahaya saat batu menyala, gelembung saat buaya tenggelam, dan bunyi "klik" lembut di CTA. Musik latar tipis bertempo cepat, volume rendah di bawah narasi. Loudness akhir sekitar -14 LUFS, true peak maksimal -1,5 dBTP.
+- Subtitle burn-in per 2-4 kata, sinkron dengan narasi, di sepertiga bawah layar (tidak menutupi wajah). Kata kunci "buaya", "bentrok", "tidak cocok", "kurang", "terlewat", "Kit", "Word", "Excel" berwarna kuning #FCD34D. Angka tampil sebagai digit.
+
+NASKAH NARASI (92 kata):
+"Kancil mau menyeberangkan berkas penawaran konsultansi, tapi sungainya penuh buaya. Buaya pertama: jadwal tenaga ahli bentrok. Buaya kedua: rekap biaya tidak cocok. Buaya ketiga: lampiran kurang. Buaya keempat: masa berlaku legalitas terlewat. Kancil melompat. Batu pertama, alat Excel jadwal tenaga ahli. Batu kedua, kalkulator rekap penawaran. Batu ketiga, checklist lampiran. Batu keempat, lembar kendali masa berlaku. Buaya-buaya tenggelam, berkas sampai di seberang. Semuanya ada di Kit Penyedia Jasa Konsultansi Pemerintah, Peraturan LKPP tiga tahun dua ribu dua puluh enam: dua puluh dokumen Word, tiga alat Excel, siap edit. Klik tombol di bawah."
+
+STRUKTUR ADEGAN (total sekitar 36 detik, sinkronkan dengan narasi):
+1. 00:00-00:05 HOOK: Kancil berdiri di tepi sungai memeluk map berkas biru, kamera zoom pelan ke arah sungai yang gelap. Badge "4 JEBAKAN BERKAS PENAWARAN" sudah tampil penuh sejak frame pertama, di atas kepala Kancil. Kancil melirik ke air, mata buaya mulai mengintip.
+2. 00:05-00:12 KONFLIK: Empat buaya muncul satu per satu dari sungai, tiap kemunculan ditandai geraman dan percikan air. Label merah di atas tiap buaya muncul sinkron dengan narasi: "JADWAL AHLI BENTROK", "REKAP BIAYA TIDAK COCOK", "LAMPIRAN KURANG", "MASA BERLAKU TERLEWAT". Kamera sedikit bergetar di buaya keempat.
+3. 00:12-00:24 KLIMAKS: Kancil melompat ke 4 batu loncatan, masing-masing sekitar 3 detik. Batu 1 menyala kuning dengan label "ALAT EXCEL JADWAL AHLI", buaya pertama menyusut dan terdorong ke bawah air. Batu 2 menyala dengan label "KALKULATOR REKAP PENAWARAN", buaya kedua tenggelam. Batu 3 menyala dengan label "CHECKLIST LAMPIRAN", buaya ketiga tenggelam. Batu 4 menyala dengan label "LEMBAR KENDALI MASA BERLAKU", buaya keempat tenggelam. Label merah di atas buaya berubah menjadi centang hijau saat buayanya kalah.
+4. 00:24-00:28 RESOLUSI: Kancil mendarat di tepi seberang di depan gedung kantor kecil yang bercahaya, mengangkat map berkas dengan lega, sungai tenang. Teks positif singkat di atas kepala: "SIAP DIKIRIM".
+5. 00:28-00:36 CTA: Latar berubah biru navy #1E3A8A polos. Kartu produk "Kit Penyedia Jasa Konsultansi Pemerintah LKPP 3/2026" dengan chip "20 Word", "3 Excel", "Siap edit". Tombol oranye #F97316 besar "KLIK TOMBOL DI BAWAH" dengan panah ke bawah yang berdenyut sampai akhir. Teks kecil di bawah kartu: "Template dan kalkulator isian siap edit, bukan jaminan menang seleksi, bukan opini hukum atau pajak."
+
+LARANGAN ISI: tanpa harga, angka rupiah, diskon, atau harga coret. Tanpa logo atau nama brand. Tanpa testimoni, rating, atau klaim di luar naskah. Tanpa karakter atau gaya milik pihak lain.
