@@ -1,0 +1,57 @@
+<template>
+  <style>
+/*SHARED*/
+    .qm { position:absolute; left:842px; top:300px; font-size:180px; font-weight:900; color:#FFD23F; text-shadow:0 8px 20px rgba(0,0,0,.5); }
+    .row { margin-top:12px; padding:10px 12px; border-radius:12px; background:#fff; border:3px solid rgba(11,37,69,.3); font-size:26px; font-weight:800; line-height:1.15; }
+    .row small { display:block; font-size:20px; font-weight:700; color:#13315C; opacity:.7; letter-spacing:.04em; }
+    .arr { display:block; margin:4px auto 0; width:40px; height:40px; }
+    .ok { display:inline-block; margin-top:12px; }
+  </style>
+  <div id="root" data-composition-id="s1" data-width="1080" data-height="1920">
+    <div id="s1q" class="q"><span id="s1qi" class="q-in"><span class="rec"></span><span class="tag">TANYA:</span>Paling bikin pusing nyusun Renja?</span></div>
+
+    <div id="s1a" class="card L" style="top:340px">
+      <div class="kick">Masalahnya</div>
+      <div class="big">bukan nulisnya</div>
+      <div class="pill g ok" style="background:#1F9D55;color:#fff">format aman</div>
+    </div>
+
+    <div id="s1b" class="card R navy" style="top:340px">
+      <div class="kick">Tapi saat</div>
+      <div class="big">Verifikasi</div>
+      <div class="big" style="color:#FFD23F">Bappeda</div>
+    </div>
+
+    <div id="s1c" class="card L" style="top:340px">
+      <div class="kick">Ditanya</div>
+      <div id="s1r1" class="row"><small>RENJA</small>Sasaran</div>
+      <svg class="arr" viewBox="0 0 40 40" data-layout-ignore><path id="s1ln" d="M20 36 L20 6 M8 16 L20 4 L32 16" stroke="#D7263D" stroke-width="6" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="70" stroke-dashoffset="70"/></svg>
+      <div id="s1r2" class="row"><small>RENSTRA</small>Target yang mana?</div>
+    </div>
+
+    <div id="s1qm" class="qm" data-layout-ignore>?</div>
+
+    <div id="s1d" class="card R navy" style="top:520px">
+      <div class="kick">Reaksinya</div>
+      <div class="big">banyak yang langsung</div>
+      <div class="big" style="color:#FFD23F">diem.</div>
+    </div>
+  </div>
+  <script>
+  const tl = gsap.timeline({ paused: true });
+  const inn=(s,t,o={})=>tl.fromTo(s,{opacity:0,scale:.82,y:30,rotation:o.r0||0},{opacity:1,scale:1,y:0,rotation:o.r||0,duration:.38,ease:"back.out(1.8)"},t);
+  const out=(s,t)=>tl.to(s,{opacity:0,scale:.9,duration:.25,ease:"power2.in"},t);
+  tl.fromTo("#s1qi",{opacity:0,y:-20},{opacity:1,y:0,duration:.3,ease:"power2.out"},0.0);
+  inn("#s1a",0.2); out("#s1a",1.9);
+  inn("#s1b",2.35); out("#s1b",4.0);
+  inn("#s1c",4.15);
+  tl.to("#s1ln",{strokeDashoffset:0,duration:.4,ease:"power2.out"},5.4);
+  tl.fromTo("#s1r2",{backgroundColor:"#ffffff"},{backgroundColor:"#FFD23F",duration:.2},6.1);
+  out("#s1c",7.75);
+  tl.fromTo("#s1qm",{opacity:0,scale:.3,rotation:-25},{opacity:1,scale:1,rotation:10,duration:.4,ease:"back.out(2.5)"},6.95);
+  tl.to("#s1qm",{opacity:0,duration:.2},7.8);
+  inn("#s1d",8.0); out("#s1d",9.72);
+  tl.to("#s1qi",{opacity:0,y:-20,duration:.2},9.75);
+  window.__timelines["s1"] = tl;
+  </script>
+</template>

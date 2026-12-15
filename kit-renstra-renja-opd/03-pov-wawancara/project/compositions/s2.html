@@ -1,0 +1,78 @@
+<template>
+  <style>
+    #root { position:absolute; inset:0; pointer-events:none; font-family:Inter, sans-serif; color:#0B2545; }
+    .q { position:absolute; left:90px; width:900px; top:226px; text-align:center; }
+    .q-in { display:inline-block; padding:16px 30px 18px; border-radius:999px; background:#0B2545; color:#fff; border:4px solid #FFD23F; font-weight:900; font-size:36px; line-height:1.15; box-shadow:0 12px 30px rgba(0,0,0,.35); }
+    .q-in .rec { display:inline-block; width:18px; height:18px; border-radius:50%; background:#D7263D; margin-right:12px; vertical-align:4px; }
+    .q-in .tag { color:#FFD23F; margin-right:10px; }
+    .card { position:absolute; width:250px; padding:22px 24px 24px; border-radius:22px; background:#F4F1EA; border:4px solid #0B2545; box-shadow:0 16px 36px rgba(0,0,0,.38); }
+    .L { left:48px; } .R { left:782px; }
+    .kick { font-size:28px; font-weight:700; letter-spacing:.04em; text-transform:uppercase; color:#13315C; opacity:.85; }
+    .big { font-size:42px; font-weight:900; line-height:1.04; letter-spacing:-.01em; }
+    .mid { font-size:32px; font-weight:700; line-height:1.15; }
+    .red { color:#D7263D; }
+    .navy { background:#0B2545; color:#fff; border-color:#FFD23F; }
+    .navy .kick { color:#FFD23F; }
+    .pill { display:inline-block; padding:6px 16px 8px; border-radius:999px; font-size:30px; font-weight:900; }
+    .pill.r { background:#D7263D; color:#fff; } .pill.y { background:#FFD23F; color:#0B2545; } .pill.g { background:#1F9D55; color:#fff; }
+
+    .cmp { margin-top:10px; display:grid; grid-template-columns:1fr 44px 1fr; gap:6px; align-items:center; }
+    .cmp .h { font-size:18px; font-weight:900; letter-spacing:.05em; color:#13315C; text-align:center; }
+    .cmp .c { padding:8px 6px; border-radius:8px; background:#fff; border:2px solid rgba(11,37,69,.3); font-size:20px; font-weight:800; text-align:center; }
+    .cmp .eq { width:40px; height:40px; border-radius:50%; background:#1F9D55; color:#fff; font-size:28px; font-weight:900; text-align:center; line-height:40px; }
+    .note { position:absolute; left:770px; top:700px; width:262px; padding:22px 20px; background:#FFE066; border-radius:6px; box-shadow:0 14px 30px rgba(0,0,0,.4); font-size:30px; font-weight:900; color:#0B2545; line-height:1.15; }
+    .cal { margin-top:10px; border-radius:12px; overflow:hidden; border:3px solid #0B2545; background:#fff; text-align:center; }
+    .cal .top { background:#D7263D; color:#fff; font-size:20px; font-weight:900; padding:6px 0; letter-spacing:.08em; }
+    .cal .m { font-size:40px; font-weight:900; padding:12px 0 14px; position:relative; }
+    .ring { position:absolute; left:8px; top:2px; width:206px; height:64px; }
+    .foot { font-size:19px; font-weight:700; margin-top:10px; opacity:.85; line-height:1.2; }
+  </style>
+  <div id="root" data-composition-id="s2" data-width="1080" data-height="1920">
+    <div id="s2q" class="q"><span id="s2qi" class="q-in"><span class="rec"></span><span class="tag">TANYA:</span>Terus yang sering kelewat?</span></div>
+
+    <div id="s2a" class="card R navy" style="top:340px">
+      <div class="kick">Sering kelewat</div>
+      <div class="big" style="color:#FFD23F;font-size:64px">SIPD</div>
+    </div>
+
+    <div id="s2b" class="card L" style="top:340px; width:290px">
+      <div class="kick">Harus sama</div>
+      <div class="cmp">
+        <div class="h">DOKUMEN</div><div></div><div class="h">SIPD</div>
+        <div class="c">Pagu</div><div id="s2e1" class="eq">=</div><div class="c">Pagu</div>
+        <div id="s2c1" class="c">Program</div><div id="s2e2" class="eq">=</div><div id="s2c2" class="c">Program</div>
+      </div>
+      <div id="s2p" class="pill r" style="margin-top:12px">beda 1 baris</div>
+    </div>
+
+    <div id="s2n" class="note" data-layout-ignore>Catatan verifikasi:<br><span style="color:#D7263D">pagu beda!</span></div>
+
+    <div id="s2c" class="card L" style="top:340px">
+      <div class="kick">Renja 2028</div>
+      <div class="cal"><div class="top">2027</div><div class="m">JANUARI
+        <svg class="ring" viewBox="0 0 206 64" data-layout-ignore><ellipse id="s2ring" cx="103" cy="32" rx="98" ry="28" stroke="#D7263D" stroke-width="5" fill="none" stroke-dasharray="420" stroke-dashoffset="420"/></svg></div></div>
+      <div class="foot">*di banyak daerah, jadwal ikut SE Bappeda</div>
+    </div>
+  </div>
+  <script>
+  const tl = gsap.timeline({ paused: true });
+  const inn=(s,t,o={})=>tl.fromTo(s,{opacity:0,scale:.82,y:30,rotation:o.r0||0},{opacity:1,scale:1,y:0,rotation:o.r||0,duration:.38,ease:"back.out(1.8)"},t);
+  const out=(s,t)=>tl.to(s,{opacity:0,scale:.9,duration:.25,ease:"power2.in"},t);
+  tl.fromTo("#s2qi",{opacity:0,y:-20},{opacity:1,y:0,duration:.3,ease:"power2.out"},0.02);
+  inn("#s2a",0.1); out("#s2a",3.9);
+  inn("#s2b",1.5);
+  tl.fromTo("#s2e1",{opacity:0,scale:0},{opacity:1,scale:1,duration:.25,ease:"back.out(3)"},3.3);
+  tl.fromTo("#s2e2",{opacity:0,scale:0},{opacity:1,scale:1,duration:.25,ease:"back.out(3)"},3.45);
+  tl.to("#s2e2",{backgroundColor:"#D7263D",duration:.15},4.75);
+  tl.to("#s2c2",{backgroundColor:"#FFD6DB",borderColor:"#D7263D",duration:.15},4.75);
+  tl.fromTo("#s2p",{opacity:0,scale:1.7},{opacity:1,scale:1,duration:.25,ease:"power3.out"},5.0);
+  out("#s2b",6.95);
+  tl.fromTo("#s2n",{opacity:0,scale:1.6,rotation:-12},{opacity:1,scale:1,rotation:6,duration:.3,ease:"power3.out"},5.9);
+  tl.to("#s2n",{opacity:0,duration:.25},7.6);
+  inn("#s2c",7.15);
+  tl.to("#s2ring",{strokeDashoffset:0,duration:.5,ease:"power2.out"},8.98);
+  out("#s2c",9.72);
+  tl.to("#s2qi",{opacity:0,y:-20,duration:.2},9.75);
+  window.__timelines["s2"] = tl;
+  </script>
+</template>
